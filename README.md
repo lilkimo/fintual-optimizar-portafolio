@@ -2,6 +2,8 @@
 
 La API está publicada en https://fintual-optimizar-portafolio.fastapicloud.dev ([docs](https://fintual-optimizar-portafolio.fastapicloud.dev/docs)).
 
+Se consideró que siempre se entregarán los archivos en el formato correcto, por lo que no hay validación de la estructura del csv.
+
 ```bash
 curl -X POST https://fintual-optimizar-portafolio.fastapicloud.dev/optimize-portfolio \
   -F "file=@returns.csv" \
